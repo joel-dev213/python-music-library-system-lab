@@ -35,6 +35,7 @@ python-music-library-system-lab/
 ├── docs/
 │   └── screenshot.png       # Demo and test-run screenshot used in this README
 ├── lib/
+│   ├── demo.py              # Runnable example that prints library statistics
 │   ├── song.py              # Song class and library statistics
 │   └── testing/
 │       ├── conftest.py      # Pytest output formatting
@@ -77,8 +78,15 @@ pipenv shell
 
 ## Usage
 
-The `Song` class lives in `lib/song.py`, so run your script from the `lib`
-directory or add `lib` to `PYTHONPATH`.
+To see the class in action, run the included demo from the `lib` directory:
+
+```bash
+cd lib
+python3 demo.py
+```
+
+The `Song` class lives in `lib/song.py`, so run your own scripts from the
+`lib` directory or add `lib` to `PYTHONPATH`.
 
 ```python
 from song import Song
